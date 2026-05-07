@@ -1,0 +1,22 @@
+location_id	country_code	city_ar	city_lat	institution_ar	institution_lat	n_objects	n_versions
+MS0000Unknown	0000	مجهول	Unknown	مجموعة مجهولة	Unknown collection	1	1
+MS0000UnknownPrivate	0000	مجهول	unknown	مجموعة خاصة	Private Collection	6	6
+MS0001ChicagoISAC	0001	شيكاغو	Chicago	معهد الدراسات المجتمعات القديمة	Institute for the Study of Ancient Cultures	4	4
+MS0001PhiladelphiaPenn	0001	فيلادلفيا	Philadelphia	متحف الآثار وعلم الانسان في جامعة پنسلفانيا	Penn Museum	5	5
+MS0001PrincetonUL	0001	برينستون، نيو جيرسي	Princeton :: New Jersey	مكتبة جامعت برينستون	Princeton University Library	1	1
+MS0001VirginiaPrivate	0001	فرجينيا	Virginia	مجموعة خاصة	Private Collection	1	1
+MS0044LondonBL	0044	لندن	London	المكتبة البريطانية	British Library	1	1
+MS0044LondonKhalili	0044	لندن	London	مجموعة الخليلي	Khalili Collection	60	60
+MS0044LondonSOAS	0044	لندن	London	مكتبة مدرسة الدراسات الشرقية والافريقية	Library of the School of Oriental and African Studies (SOAS)	5	5
+MS0044LondonSamFogg	0044	لندن	London	سام فوج لالكتب النادرة	Sam Fogg Rare Books	7	7
+MS0047OsloSchoeyen	0047	أوسلو; لندن	Oslo; London	مجموعت شوين	Schøyen Collection	2	2
+MS0049BerlinSBB	0049	برلين	Berlin	مكتبة برلين الحكومية	State Library of Berlin :: Staatsbibliothek zu Berlin	1	1
+MS0049LeipzigUBL	0049	لايبزيغ	Leipzig	مكتبة جامعة لايبزيغ	Leipzig University Library :: Universitätsbibliothek Leipzig	1	1
+MS0049MunichBSB	0049	ميونيخ	Munich	المكتبة البافارية الحكومية	Bavarian State Library :: Bayerische Staatsbibliothek	1	1
+MS0081TokyoKurita	0081	مجهول	Unknown	coلecتoن oف اسo كرت	Majmūʿaŧ Īsāw Kūrītā	1	1
+MS0086BeijingCNL	0086	بكين	Beijing	المكتبة الوطنية الصينية	National Library of China	1	1
+MS0090IstanbulTopkapi	0090	اسطنبول	Istanbul	قصر طوب قابي	Topkapi Serail	1	1
+MS0092IslamabadAmanUrRahman	0092	اسلاماباد; دبي	Islamabad; Dubai	مجموعة أمان الرحمان	Aman ur Rahman Collection	1	1
+MS0093KabulANA	0093	كابل	Kabul	أرشيف ملي أفغنستان	Afghanistan National Archives	99	99
+MS0098TehranUL	0098	طهران :: تهران	Tehran	المكتبة المركزية لجامعة طهران :: كتابخانه مركزي دانشگاه تهران	Tihran University Library	1	1
+MS0972JerusalemNLI	0972	القدس	Jerusalem	المكتبة الوطنية الاسرائيلية	National Library of Israel	233	233

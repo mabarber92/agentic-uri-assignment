@@ -1,0 +1,16 @@
+00#BOOK#URI######: <FULL_BOOK_URI>
+10#BOOK#GENRES###: <src@keyword, src@keyword>
+10#BOOK#TITLEA#AR: <short title in betacode>
+10#BOOK#TITLEB#AR: <full title in betacode>
+20#BOOK#WROTE####: <Althurayya URI(s) for place(s) where written, comma-separated>
+30#BOOK#WROTE##AH: <YYYY-MMM-DD>
+40#BOOK#ABRIDGED#: <book URI of original work, if this is an abridgement>
+40#BOOK#COMMENTD#: <book URI of original work, if this is a commentary>
+40#BOOK#PRECEDED#: <book URI of preceding work, if known>
+40#BOOK#FOLLOWED#: <book URI of following work, if known>
+80#BOOK#EDITIONS#: <permalink to a printed edition>
+80#BOOK#LINKS####:
+80#BOOK#MSS######: <permalink to a manuscript witness>
+80#BOOK#STUDIES##: <permalink to secondary scholarship>
+80#BOOK#TRANSLAT#: <permalink to a translation>
+90#BOOK#COMMENT##:

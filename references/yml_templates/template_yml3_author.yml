@@ -1,0 +1,17 @@
+00#AUTH#URI######: <FULL_AUTHOR_URI>
+10#AUTH#ISM####AR: <ism (first name) in betacode>
+10#AUTH#KUNYA##AR: <kunya(s) in betacode, comma-separated>
+10#AUTH#LAQAB##AR: <laqab(s) in betacode, comma-separated>
+10#AUTH#NASAB##AR: <nasab (ancestry chain) in betacode; use b. for ibn, bt. for bint>
+10#AUTH#NISBA##AR: <nisba(s) in betacode, comma-separated>
+10#AUTH#SHUHRA#AR: <most recognizable form of the name, in betacode>
+20#AUTH#BORN####: <Althurayya URI(s) of place(s) of birth, comma-separated>
+20#AUTH#DIED####: <Althurayya URI(s) of place(s) of death, comma-separated>
+20#AUTH#RESIDED#: <Althurayya URI(s) of place(s) of residence, comma-separated>
+20#AUTH#VISITED#: <Althurayya URI(s) of place(s) visited, comma-separated>
+30#AUTH#BORN##AH: <YYYY-MMM-DD; X for unknown>
+30#AUTH#DIED##AH: <YYYY-MMM-DD; X for unknown>
+40#AUTH#STUDENTS#: <comma-separated list of student author URIs>
+40#AUTH#TEACHERS#: <comma-separated list of teacher author URIs>
+80#AUTH#BIBLIO###: <Worldcat permalinks, comma-separated>
+90#AUTH#COMMENT##:
