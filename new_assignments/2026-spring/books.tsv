@@ -1,0 +1,3 @@
+book_uri	author_uri	book_id	title_ar	title_lat	yml_path	date_proposed	annotator	reasoning
+1450FulanFulani.SecondBook	1450FulanFulani	SecondBook	الكتاب الثاني	SecondBook	yml/1450FulanFulani.SecondBook.yml	2026-05-06	MB	New book by new author; title keyword SecondBook is unique within author's campaign books
+0542IbnMunjibTajRiyasaIbnSayrafi.QanunDiwanRasail	0542IbnMunjibTajRiyasaIbnSayrafi	QanunDiwanRasail	قانون ديوان الرسائل	Qanun Diwan al-Rasail	yml/0542IbnMunjibTajRiyasaIbnSayrafi.QanunDiwanRasail.yml	2026-05-07	MB	New book by existing author; keywords Qanun+Diwan+Rasail are all distinctive and match corpus naming conventions for Qanun-titled works; unique within author's corpus books and campaign.
